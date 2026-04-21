@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playlist Service</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<header class="header"><h1>Playlist Service</h1></header>
+<main class="container">
+  <section class="card">
+    <h2>Авторизація</h2>
+    <form id="login-form">
+      <input id="username" placeholder="Username" required>
+      <input id="password" type="password" placeholder="Password" required>
+      <button type="submit">Увійти</button>
+    </form>
+    <div style="margin-top: 12px; display:flex; gap:8px; flex-wrap:wrap;">
+      <button id="logout-btn" type="button">Вийти</button>
+      <button id="refresh-btn" type="button">Оновити дані</button>
+    </div>
+    <p id="status"></p>
+  </section>
+
+  <section class="card">
+    <h2>Користувачі</h2>
+    <ul id="users"></ul>
+  </section>
+
+  <section class="card">
+    <h2>Плейлисти</h2>
+    <ul id="playlists"></ul>
+  </section>
+
+  <section class="card">
+    <h2>Створити плейлист</h2>
+    <form id="playlist-form">
+      <input id="playlist-name" placeholder="Назва плейлиста" required>
+      <input id="playlist-description" placeholder="Опис">
+      <label style="display:block; margin:8px 0;">
+        <input id="playlist-public" type="checkbox"> Публічний плейлист
+      </label>
+      <button type="submit">Створити</button>
+    </form>
+    <p id="playlist-status"></p>
+  </section>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
